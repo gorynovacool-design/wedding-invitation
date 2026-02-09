@@ -5,14 +5,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Даниил & Елизавета</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
 <style>
 body {
     margin: 0;
-    font-family: 'Arial', sans-serif;
+    font-family: 'Great Vibes', cursive;
     background: #faf8f5;
     color: #333;
     overflow-x: hidden;
 }
+
 .intro {
     height: 100vh;
     display: flex;
@@ -21,36 +25,49 @@ body {
     justify-content: center;
     text-align: center;
 }
+
 .intro h1 {
-    font-size: 42px;
+    font-size: 56px;
     margin-bottom: 10px;
 }
+
 .intro p {
-    font-size: 20px;
-    margin-bottom: 30px;
+    font-size: 26px;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
 }
+
 button {
-    padding: 14px 28px;
-    font-size: 16px;
+    padding: 16px 40px;
+    font-size: 20px;
     border: none;
-    border-radius: 30px;
-    background: #e6dcd0;
+    border-radius: 40px;
+    background: #e8ded2;
     cursor: pointer;
+    font-family: 'Great Vibes', cursive;
 }
+
 .section {
-    padding: 60px 20px;
+    padding: 70px 25px;
     text-align: center;
     opacity: 0;
-    transform: translateY(20px);
-    transition: all 1s ease;
+    transform: translateY(25px);
+    transition: all 1.2s ease;
 }
+
 .section.visible {
     opacity: 1;
     transform: translateY(0);
 }
+
+.section p {
+    font-size: 28px;
+    line-height: 1.6;
+}
+
 .photo {
-    max-width: 90%;
-    border-radius: 20px;
+    max-width: 85%;
+    border-radius: 26px;
 }
 </style>
 </head>
@@ -58,15 +75,17 @@ button {
 
 <div class="intro" id="intro">
     <h1>Даниил & Елизавета</h1>
-    <p>02 мая 2026</p>
+    <p>02 МАЯ 2026</p>
     <button onclick="startInvitation()">Открыть приглашение ♫</button>
 </div>
 
 <audio id="music" src="music.mp3" loop></audio>
 
 <div class="section">
-    <p>Дорогие друзья и близкие,<br><br>
-    Мы будем счастливы разделить с вами один из самых важных дней в нашей жизни.</p>
+    <p>
+    Дорогие друзья и близкие,<br><br>
+    Мы будем счастливы разделить с вами один из самых важных дней в нашей жизни.
+    </p>
 </div>
 
 <div class="section">
@@ -82,7 +101,10 @@ button {
 </div>
 
 <div class="section">
-    <p>С любовью,<br>Даниил и Елизавета 🤍</p>
+    <p>
+    С любовью,<br>
+    Даниил и Елизавета 🤍
+    </p>
 </div>
 
 <script>
