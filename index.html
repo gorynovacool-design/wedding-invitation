@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Даниил & Елизавета</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #faf8f5;
+    color: #333;
+    overflow-x: hidden;
+}
+.intro {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.intro h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+.intro p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+button {
+    padding: 14px 28px;
+    font-size: 16px;
+    border: none;
+    border-radius: 30px;
+    background: #e6dcd0;
+    cursor: pointer;
+}
+.section {
+    padding: 60px 20px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 1s ease;
+}
+.section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+.photo {
+    max-width: 90%;
+    border-radius: 20px;
+}
+</style>
+</head>
+<body>
+
+<div class="intro" id="intro">
+    <h1>Даниил & Елизавета</h1>
+    <p>02 мая 2026</p>
+    <button onclick="startInvitation()">Открыть приглашение ♫</button>
+</div>
+
+<audio id="music" src="music.mp3" loop></audio>
+
+<div class="section">
+    <p>Дорогие друзья и близкие,<br><br>
+    Мы будем счастливы разделить с вами один из самых важных дней в нашей жизни.</p>
+</div>
+
+<div class="section">
+    <img src="photo.jpg" class="photo">
+</div>
+
+<div class="section">
+    <p>
+    📅 02.05.2026<br>
+    📍 Ресторан «Хаят»<br>
+    г. Москва, Краснодарская улица, д. 66
+    </p>
+</div>
+
+<div class="section">
+    <p>С любовью,<br>Даниил и Елизавета 🤍</p>
+</div>
+
+<script>
+function startInvitation() {
+    document.getElementById('intro').style.display = 'none';
+    document.getElementById('music').play();
+    revealSections();
+}
+
+function revealSections() {
+    const sections = document.querySelectorAll('.section');
+    let delay = 0;
+    sections.forEach(sec => {
+        setTimeout(() => sec.classList.add('visible'), delay);
+        delay += 600;
+    });
+}
+</script>
+
+</body>
+</html>
